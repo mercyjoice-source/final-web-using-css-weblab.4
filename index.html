@@ -1,0 +1,310 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>MFC Fitness Center</title>
+
+    <link rel="stylesheet" href="chap4.css">
+</head>
+
+<body>
+
+    <!-- NAVIGATION -->
+    <nav>
+        <div class="logo">
+            MFC <span>FITNESS</span>
+        </div>
+
+        <div class="nav-links">
+            <a href="#home">Home</a>
+            <a href="#programs">Programs</a>
+            <a href="#trainers">Trainers</a>
+            <a href="#schedule">Schedule</a>
+            <a href="#join">Join Us</a>
+        </div>
+    </nav>
+
+
+    <!-- HERO SECTION -->
+    <section class="hero" id="home">
+
+        <div class="hero-content">
+            <p class="tag">TRAIN • TRANSFORM • THRIVE</p>
+
+            <h1>BUILD YOUR <span>STRONGEST</span> SELF</h1>
+
+            <p>
+                Welcome to MFC Fitness Center, where fitness meets motivation.
+                Train smarter, stay stronger, and achieve your goals.
+            </p>
+
+            <a href="#join" class="btn">START YOUR JOURNEY</a>
+        </div>
+
+    </section>
+
+
+    <!-- ABOUT -->
+    <section class="about">
+
+        <div class="section-title">
+            <p>WHY CHOOSE US?</p>
+            <h2>Your Fitness. Your Journey. Your Success.</h2>
+        </div>
+
+        <div class="feature-container">
+
+            <div class="feature-card">
+                <div class="icon">💪</div>
+                <h3>Strength Training</h3>
+                <p>
+                    Build strength and confidence with modern equipment
+                    and professional guidance.
+                </p>
+            </div>
+
+            <div class="feature-card">
+                <div class="icon">🏃</div>
+                <h3>Cardio Zone</h3>
+                <p>
+                    Improve endurance and stay active with exciting
+                    cardio workouts.
+                </p>
+            </div>
+
+            <div class="feature-card">
+                <div class="icon">🥗</div>
+                <h3>Nutrition Support</h3>
+                <p>
+                    Get practical guidance to support your fitness
+                    and wellness goals.
+                </p>
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- PROGRAMS -->
+    <section class="program-section" id="programs">
+
+        <div class="section-title">
+            <p>OUR PROGRAMS</p>
+            <h2>Find The Workout That Fits You</h2>
+        </div>
+
+        <div class="program-grid">
+
+            <div class="program-card">
+                <h3>🔥 Power Strength</h3>
+                <p>Improve strength, stability, and overall fitness.</p>
+                <button>Explore Program</button>
+            </div>
+
+            <div class="program-card">
+                <h3>⚡ HIIT Training</h3>
+                <p>High-energy workouts designed for an active lifestyle.</p>
+                <button>Explore Program</button>
+            </div>
+
+            <div class="program-card">
+                <h3>🧘 Yoga & Balance</h3>
+                <p>Improve flexibility, balance, and relaxation.</p>
+                <button>Explore Program</button>
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- TRAINERS -->
+    <section class="trainer-section" id="trainers">
+
+        <div class="section-title">
+            <p>MEET OUR TEAM</p>
+            <h2>Professional Fitness Trainers</h2>
+        </div>
+
+
+        <!-- ADJACENT SIBLING SELECTOR DEMO -->
+
+        <div class="trainer-container">
+
+            <div class="trainer-name">
+                <h3>Alex Johnson</h3>
+                <p>Strength Coach</p>
+            </div>
+
+            <div class="trainer-info">
+                <p>
+                    💪 Specialized in strength training and personalized workouts.
+                </p>
+            </div>
+
+
+            <div class="trainer-name">
+                <h3>Sarah Williams</h3>
+                <p>Yoga Trainer</p>
+            </div>
+
+            <div class="trainer-info">
+                <p>
+                    🧘 Specialized in flexibility, yoga, and wellness training.
+                </p>
+            </div>
+
+
+            <div class="trainer-name">
+                <h3>David Miller</h3>
+                <p>Cardio Coach</p>
+            </div>
+
+            <div class="trainer-info">
+                <p>
+                    🏃 Specialized in endurance and high-energy cardio training.
+                </p>
+            </div>
+
+        </div>
+
+        <p class="hover-text">
+            Hover over a trainer name to reveal more information!
+        </p>
+
+    </section>
+
+
+    <!-- SCHEDULE TABLE -->
+    <section class="schedule-section" id="schedule">
+
+        <div class="section-title">
+            <p>WEEKLY SCHEDULE</p>
+            <h2>Plan Your Workout</h2>
+        </div>
+
+        <div class="table-box">
+
+            <table id="fitnessTable">
+
+                <tr>
+                    <th>Day</th>
+                    <th>Workout</th>
+                    <th>Time</th>
+                    <th>Trainer</th>
+                </tr>
+
+                <tr>
+                    <td>Monday</td>
+                    <td>Strength Training</td>
+                    <td>6:00 AM</td>
+                    <td>Alex</td>
+                </tr>
+
+                <tr>
+                    <td>Tuesday</td>
+                    <td>HIIT Workout</td>
+                    <td>7:00 AM</td>
+                    <td>David</td>
+                </tr>
+
+                <tr>
+                    <td>Wednesday</td>
+                    <td>Yoga & Flexibility</td>
+                    <td>6:30 AM</td>
+                    <td>Sarah</td>
+                </tr>
+
+                <tr>
+                    <td>Thursday</td>
+                    <td>Cardio Training</td>
+                    <td>7:30 AM</td>
+                    <td>David</td>
+                </tr>
+
+                <tr>
+                    <td>Friday</td>
+                    <td>Power Strength</td>
+                    <td>6:00 AM</td>
+                    <td>Alex</td>
+                </tr>
+
+            </table>
+
+        </div>
+
+    </section>
+
+
+    <!-- MEMBERSHIP FORM -->
+    <section class="join-section" id="join">
+
+        <div class="join-box">
+
+            <div class="join-content">
+                <p>JOIN TODAY</p>
+
+                <h2>Start Your Fitness Journey</h2>
+
+                <p>
+                    Fill in your details and become part of
+                    the MFC Fitness community.
+                </p>
+            </div>
+
+
+            <form>
+
+                <input type="text"
+                       placeholder="Enter Your Name"
+                       required>
+
+                <input type="email"
+                       placeholder="Enter Your Email"
+                       required>
+
+                <input type="tel"
+                       placeholder="Enter Your Phone Number"
+                       required>
+
+                <select required>
+                    <option value="">Select Membership Plan</option>
+                    <option>Basic Plan</option>
+                    <option>Premium Plan</option>
+                    <option>Personal Training Plan</option>
+                </select>
+
+                <button type="submit">
+                    JOIN FITNESS CENTER
+                </button>
+
+            </form>
+
+        </div>
+
+    </section>
+
+
+    <!-- FOOTER -->
+
+    <footer>
+
+        <h2>MFC FITNESS CENTER</h2>
+
+        <p>
+            Train Strong. Live Healthy. Stay Motivated.
+        </p>
+
+        <p class="copyright">
+            © 2026 MFC Fitness Center | Advanced CSS3 Webpage
+        </p>
+
+    </footer>
+
+</body>
+
+</html>
